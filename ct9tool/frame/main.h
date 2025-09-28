@@ -1,0 +1,7 @@
+
+
+ #pragma once
+ 
+/*
+source /opt/myir-imx-fb/4.1.15-2.0.1/environment-setup-cortexa7hf-neon-poky-linux-gnueabi
+*/
